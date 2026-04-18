@@ -1,0 +1,4 @@
+interface:
+  display_name: "C Coding Standard"
+  short_description: "Linux-kernel-aligned C coding rules"
+  default_prompt: "Use $c-coding-standard to write, review, or refactor C code according to this project coding standard."
